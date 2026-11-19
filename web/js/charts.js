@@ -15,7 +15,7 @@ const RUN = "web/data/demo_run.json";
 
 const TEXT = {
   de: {
-    speedTitle: (n, x) => `Bei ${n} synthetischen Abschnitten findet der Index die Treffer ${x}-mal schneller`,
+    speedTitle: (n, x) => `Bei ${n} Abschnitten findet der Index die Treffer ${x}-mal schneller`,
     speedSub: (q) => `Zeit für eine Suche, Median aus ${q} Abfragen. Kürzer ist besser. Die Trefferquote sagt, wie viele der fünf besten Treffer der exakten Suche auch der Index findet.`,
     exact: "vollständige Suche, jede Zeile", index: "mit Vektorindex (HNSW)",
     variants: ["vollständige Suche", "Index, ef_search 40", "Index, ef_search 200", "Index mit Rechteprüfung"],
@@ -39,7 +39,7 @@ const TEXT = {
     date: (iso) => new Date(iso).toLocaleDateString("de-DE", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Berlin" }),
   },
   en: {
-    speedTitle: (n, x) => `With ${n} synthetic chunks the index finds the hits ${x} times faster`,
+    speedTitle: (n, x) => `With ${n} chunks the index finds the hits ${x} times faster`,
     speedSub: (q) => `Time for one search, median of ${q} queries. Shorter is better. Recall says how many of the exact search's top five hits the index finds as well.`,
     exact: "exact search, every row", index: "with the vector index (HNSW)",
     variants: ["exact search", "index, ef_search 40", "index, ef_search 200", "index with access check"],

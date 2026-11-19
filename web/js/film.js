@@ -1,8 +1,7 @@
 /* Präsentation tab: the project told in nine short scenes that play by themselves.
  * Context: the scenes are static HTML with CSS animations that start when a scene becomes
- * active; this module is the clock (play, pause, chapters, captions). Once the last scene has
- * played out it opens the project tab. With reduced motion the film starts paused, every scene
- * shows its final picture and the tab never switches by itself. | Input: clicks, keys,
+ * active; this module is the clock (play, pause, chapters, captions). With reduced motion the
+ * film starts paused and every scene shows its final picture. | Input: clicks, keys,
  * visibility | Output: active scene, caption, chapter progress. */
 
 import { currentLang } from "./lang.js";
@@ -70,26 +69,10 @@ function paintProgress() {
   if (bar) bar.style.transform = `scaleX(${Math.min(1, state.elapsed / CHAPTERS[state.scene].ms)})`;
 }
 
-// A film that has played to the end hands over to the project tab through the tab itself, so
-// address, history and tab bar follow; it waits on its first scene for the next visit.
-function openProject() {
-  const tab = document.getElementById("tab-projekt");
-  if (!tab || reducedMotion.matches) return false;
-  tab.click();
-  return true;
-}
-
 function frame(now) {
   state.elapsed += now - state.last;
   state.last = now;
-  if (state.elapsed >= CHAPTERS[state.scene].ms) {
-    const finished = state.scene === CHAPTERS.length - 1;
-    showScene((state.scene + 1) % CHAPTERS.length);
-    if (finished && openProject()) {
-      paintProgress();
-      return;
-    }
-  }
+  if (state.elapsed >= CHAPTERS[state.scene].ms) showScene((state.scene + 1) % CHAPTERS.length);
   paintProgress();
   state.frame = requestAnimationFrame(frame);
 }

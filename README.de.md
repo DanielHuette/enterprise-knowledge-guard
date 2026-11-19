@@ -1,10 +1,6 @@
 # Enterprise Knowledge Guard
 
-Beantwortet Fragen zu Firmenunterlagen und setzt die Zugriffsrechte jeder Rolle in der Datenbank durch, nicht im Prompt.
-
-[English version](README.md) · [Projektseite mit Betriebsanleitung](https://enterpriseknowledge.speedofthespirit.dev/#projekt)
-
-Stand: Probelauf mit 5 Rollen und 7 Fragen, Index-Messung auf 5.015 synthetischen Abschnitten.
+[English version](README.md) · [Projektseite mit Betriebsanleitung](https://enterpriseknowledge.speedofthespirit.dev)
 
 [![CI](https://github.com/DanielHuette/enterprise-knowledge-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/DanielHuette/enterprise-knowledge-guard/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
