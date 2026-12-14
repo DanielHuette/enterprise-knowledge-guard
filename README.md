@@ -1,6 +1,6 @@
 # Enterprise Knowledge Guard
 
-[Deutsche Fassung](README.de.md) · [Project page with operating guide](https://enterpriseknowledge.speedofthespirit.dev)
+[Deutsche Fassung](README.de.md) · [Project page with operating guide](https://knowledge-guard.repocity.io) · [Try it live](https://knowledge-guard.repocity.io/app/) · [Built into the AI secretary Mia](https://daniel-huette.repocity.io)
 
 [![CI](https://github.com/DanielHuette/enterprise-knowledge-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/DanielHuette/enterprise-knowledge-guard/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
@@ -202,7 +202,7 @@ The script drives the real HTTP API against the seeded database, without a langu
 all five users ask the same seven questions, Tom requests the salary bands, tries to approve
 his own request, Miriam approves, and the planted instruction is asked about. Every answer,
 source and blocked count is written to `web/data/demo_run.json` and shown on the
-[project page](https://enterpriseknowledge.speedofthespirit.dev/#probelauf). A leak is
+[project page](https://knowledge-guard.repocity.io/#probelauf). A leak is
 counted whenever a released source belongs to a document the same API's catalog marks as
 unreadable for that user; the recorded run has none.
 

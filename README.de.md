@@ -1,6 +1,6 @@
 # Enterprise Knowledge Guard
 
-[English version](README.md) · [Projektseite mit Betriebsanleitung](https://enterpriseknowledge.speedofthespirit.dev)
+[English version](README.md) · [Projektseite mit Betriebsanleitung](https://knowledge-guard.repocity.io) · [Live ausprobieren](https://knowledge-guard.repocity.io/app/) · [Eingebaut in die KI-Sekretärin Mia](https://daniel-huette.repocity.io)
 
 [![CI](https://github.com/DanielHuette/enterprise-knowledge-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/DanielHuette/enterprise-knowledge-guard/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
@@ -158,7 +158,7 @@ Sprachmodell: Alle fünf Nutzer stellen dieselben sieben Fragen, Tom beantragt d
 Gehaltsbänder, versucht seinen Antrag selbst zu genehmigen, Miriam genehmigt, und nach der
 eingeschleusten Anweisung wird gefragt. Jede Antwort, Quelle und Zahl gesperrter Treffer
 landet in `web/data/demo_run.json` und steht auf der
-[Projektseite](https://enterpriseknowledge.speedofthespirit.dev/#probelauf). Als Leck zählt
+[Projektseite](https://knowledge-guard.repocity.io/#probelauf). Als Leck zählt
 jede freigegebene Quelle, deren Dokument das Verzeichnis derselben Schnittstelle für diesen
 Nutzer als nicht lesbar führt; der aufgezeichnete Lauf hat keines.
 
